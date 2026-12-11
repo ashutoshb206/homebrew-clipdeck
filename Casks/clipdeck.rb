@@ -1,8 +1,8 @@
 cask "clipdeck" do
-  version "1.3.0"
-  sha256 "27c31440e5e3aa729fb3ef119a5a1624943003180717ccf53a5eaf93b9b25141"
+  version "1.4.0"
+  sha256 "5f28c0d3ce473175ce104532328c4ecce53991c2448a3e4e165a30dc63065a4f"
 
-  url "https://clipdeck-mac.vercel.app/downloads/ClipDeck.dmg"
+  url "https://clipdeck-mac.vercel.app/downloads/ClipDeck-#{version}.dmg"
   name "ClipDeck"
   desc "Native, privacy-first clipboard manager for macOS"
   homepage "https://clipdeck-mac.vercel.app/"
