@@ -18,7 +18,7 @@ cask "clipdeck" do
   end
 
   zap trash: [
-    "~/Library/Application Support/Clipdeck",
+    "~/Library/Application Support/ClipboardManager",
     "~/Library/Preferences/com.clipdeck.app.plist",
   ]
 end
