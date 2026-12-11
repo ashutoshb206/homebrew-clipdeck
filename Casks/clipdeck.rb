@@ -9,13 +9,18 @@ cask "clipdeck" do
 
   depends_on macos: :ventura
 
+  # ClipDeck updates itself with Sparkle; `brew upgrade` is not needed.
+  auto_updates true
+
   app "ClipDeck.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/ClipDeck.app"],
-                   sudo: false
+  # The app is not notarized yet: remove the download quarantine so the first
+  # launch is not blocked by Gatekeeper.
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/ClipDeck.app"], must_succeed: false
   end
+
+  uninstall quit: "com.clipdeck.app"
 
   zap trash: [
     "~/Library/Application Support/ClipboardManager",
