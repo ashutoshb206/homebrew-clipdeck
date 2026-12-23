@@ -1,6 +1,6 @@
 cask "clipdeck" do
-  version "1.5.0"
-  sha256 "378d058417e9de347ea47bfca73fa8b47a7998fa73c8edf5065ac36669fa6cc3"
+  version "1.5.1"
+  sha256 "cb1db0af3c6ec2d12603f022a922d7118dd08477ef71c85b4baf516ce7b0d24e"
 
   url "https://clipdeck-mac.vercel.app/downloads/ClipDeck-#{version}.dmg"
   name "ClipDeck"
